@@ -1,0 +1,12 @@
+# network-scanner — dependencies
+#
+# Standard library ONLY. No third-party packages are required.
+#   - argparse, csv, html, ipaddress, json, re, socket, subprocess,
+#     concurrent.futures (ThreadPoolExecutor), dataclasses, datetime
+#     — all ship with Python.
+#
+# Python 3.10+ is required (uses `X | None` type syntax and
+# dataclasses). Tested on Python 3.12.
+#
+# Nothing to install. If you still want a clean environment:
+#   python3 -m venv .venv && source .venv/bin/activate
